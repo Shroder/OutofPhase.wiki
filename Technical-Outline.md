@@ -29,10 +29,12 @@ Examples:
 * A tile object that opens a door when the player is next to it (facing it) and the player presses a button
 
 **Tile Properties**
+
 condition (string) - Name of function that will return true or false depending on whether condition is met
 fire(string) - Name of function when conditions are met
 
 **Function**
+
 Condition will accept an array of objects interacting with the tile. For example, player is touching and they have pressed a button or another tile has been pushed on top of this tile.
 
 The fire function is what manipulates other tiles so the player can proceed in the game. This function can accept no arguments (very specific to an event) or be abstracted where, for example, it accepts a target that it is meant to manipulate. This target should be included in the tile properties.
