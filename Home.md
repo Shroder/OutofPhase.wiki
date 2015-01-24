@@ -7,7 +7,11 @@ Python for web support (w/ websockets)
 DAME Tile Editor (Map editor)
 
 
-## Goals/Schedule
+## Goals
+* Make game player on one computer where players can toggle between player 1 and player 2
+* Add multiplayer support over the internet
+
+#Schedule
 Saturday Noon
 * Basic framework setup
 * Rough draft of first room
