@@ -19,6 +19,7 @@ moveable: player_2
 
 ### Trigger/Event Tiles
 **Summary**
+
 These tiles contain a function property and a trigger condition property. When the condition is met, the function from the tile is run. 
 
 This tiles could be the floor, a wall, or even a tile that represents an object.
