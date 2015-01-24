@@ -12,7 +12,7 @@ DAME Tile Editor (Map editor)
 * Add multiplayer support over the internet
 
 #Schedule
-Saturday Noon
+Saturday Afternoon (By 3:00)
 * Basic framework setup
 * Rough draft of first room
     * Placeholder images
